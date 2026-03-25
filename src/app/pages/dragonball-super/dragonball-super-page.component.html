@@ -1,0 +1,16 @@
+<h1>Hola Pagina DragonBall</h1>
+<hr />
+
+<section class="row">
+    <div class="col-12 col-sm-6">
+        <app-character-add 
+        (newCharacter)="dragonBallServices.addCharacter($event)"/>
+    </div>
+
+    <div class="col-12 col-sm-6">
+    <h3>Listado</h3>
+
+    <app-character-list [characters]="dragonBallServices.characters()" [listname]="'Personajes'" />
+</div>
+</section>
+

@@ -7,6 +7,11 @@ export const appConfig: ApplicationConfig = {
   providers: [
     provideBrowserGlobalErrorListeners(),
     provideZoneChangeDetection({ eventCoalescing: true }),
-    provideRouter(routes)
+    provideRouter(routes),
+
+    {
+      provide: 'BASE_URL',
+      useValue: window.location.origin
+    }
   ]
 };
