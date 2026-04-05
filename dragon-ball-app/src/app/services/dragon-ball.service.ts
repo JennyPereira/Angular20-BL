@@ -1,5 +1,5 @@
 import { effect, Injectable, signal } from "@angular/core";
-import { Character } from "../../interfaces/character.interfaces";
+import { Character } from "../interfaces/character.interfaces";
 
 const loadFromLocalStorage = (): Character[] => {
     const data = localStorage.getItem('characters');
